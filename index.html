@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOWL & BALANCE | อาหารเพื่อสุขภาพที่ง่ายและสมดุล</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Prompt & Sarabun -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-wrapper">
+            <a href="#hero" class="brand-logo">
+                <img src="images/logo.png" alt="BOWL & BALANCE Logo">
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li>
+                        <a href="#hero" class="nav-link active">
+                            <img src="images/icon-home.png" alt="Home" class="nav-icon">
+                            <span>หน้าแรก</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#features" class="nav-link">
+                            <img src="images/icon-features.png" alt="Features" class="nav-icon">
+                            <span>จุดเด่น</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#products" class="nav-link">
+                            <img src="images/icon-products.png" alt="Products" class="nav-icon">
+                            <span>เมนูของเรา</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#promotion" class="nav-link">
+                            <img src="images/icon-promotion.png" alt="Promotion" class="nav-icon">
+                            <span>โปรโมชั่น</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="nav-link">
+                            <img src="images/icon-contact.png" alt="Contact" class="nav-icon">
+                            <span>ติดต่อเรา</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#products" class="btn btn-order-nav">สั่งอาหารเลย</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="เปิดเมนู">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-banner-wrapper">
+            <img src="images/banner.jpg" alt="BOWL & BALANCE Banner" class="hero-bg-img">
+            <div class="hero-overlay">
+                <div class="container hero-content">
+                    <span class="hero-tag">Healthy Food for Active Life</span>
+                    <h1 class="hero-title">BOWL & BALANCE</h1>
+                    <p class="hero-tagline">สุขภาพที่ดี เริ่มที่ตัวคุณ • อิ่มอร่อย เลือกสมดุลให้ทุกวัน</p>
+                    <p class="hero-desc">
+                        อาหารจานเดียวและสลัดที่คัดสรรวัตถุดิบคุณภาพสดใหม่ เพื่อนักศึกษาและคนทำงานที่ต้องการมื้ออาหารสะดวก อิ่มอร่อย ได้สารอาหารครบถ้วนและสมดุลในทุกวัน
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#products" class="btn btn-primary">ดูเมนูอาหาร</a>
+                        <a href="#promotion" class="btn btn-secondary">โปรโมชั่นพิเศษ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section (จุดเด่น) -->
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-title-box">
+                <span class="sub-title">ทำไมต้อง BOWL & BALANCE</span>
+                <h2 class="section-heading">จุดเด่นของเรา</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-features.png" alt="คัดสรรวัตถุดิบ">
+                    </div>
+                    <h3>คัดสรรวัตถุดิบสดใหม่</h3>
+                    <p>ผักสดกรอบปลอดสารพิษ และเนื้อสัตว์คัดเกรดพิเศษ ปรุงสดใหม่วันต่อวัน</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-products.png" alt="มื้ออาหารสมดุล">
+                    </div>
+                    <h3>สมดุลคุณค่าทางโภชนาการ</h3>
+                    <p>สัดส่วนโปรตีน คาร์โบไฮเดรต และไฟเบอร์พอเหมาะ ออกแบบโดยคำนึงถึงสุขภาพ</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-home.png" alt="สะดวก ทานง่าย">
+                    </div>
+                    <h3>สะดวกและทานง่าย</h3>
+                    <p>ตอบโจทย์วิถีชีวิตเร่งรีบของนักศึกษาและคนทำงานในกล่องเดียวหรือแร็ปพร้อมทาน</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section products-section">
+        <div class="container">
+            <div class="section-title-box">
+                <span class="sub-title">เมนูแนะนำเพื่อสุขภาพ</span>
+                <h2 class="section-heading">เมนูอาหารยอดนิยม</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="images/product-01.jpg" alt="Grilled Chicken Salad">
+                        <span class="product-badge">ยอดนิยม</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Grilled Chicken Salad</h3>
+                        <p class="product-desc">อกไก่ย่างหอมๆ วางบนผักสดกรอบ มะเขือเทศเชอร์รี่ และแครอทฝอย เลือกสมดุลได้ในจานเดียว</p>
+                        <div class="product-meta">
+                            <span class="product-price">89 บาท</span>
+                            <span class="product-combo">หรือเลือกเป็นชุด Healthy Set 119 บาท พร้อมเครื่องดื่ม 1</span>
+                        </div>
+                        <button class="btn btn-card-order order-trigger" data-product="Grilled Chicken Salad (89 บาท)">สั่งเลย</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="images/product-02.jpg" alt="Tuna Wholewheat Wrap">
+                        <span class="product-badge">ทานง่าย เร่งรีบ</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tuna Wholewheat Wrap</h3>
+                        <p class="product-desc">ทูน่าผสมผักสดกรอบ ห่อในแป้งโฮลวีตเนื้อนุ่ม ทานง่ายอิ่มได้ในมือเดียว ทางเลือกสำหรับวันเร่งรีบ</p>
+                        <div class="product-meta">
+                            <span class="product-price">79 บาท</span>
+                            <span class="product-combo">วัตถุดิบคัดสรร เมนูพร้อมรับประทาน</span>
+                        </div>
+                        <button class="btn btn-card-order order-trigger" data-product="Tuna Wholewheat Wrap (79 บาท)">สั่งเลย</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotion Section -->
+    <section id="promotion" class="section promotion-section">
+        <div class="container">
+            <div class="section-title-box">
+                <span class="sub-title">โปรโมชั่นสุดพิเศษ</span>
+                <h2 class="section-heading">ข้อเสนอพิเศษประจำเดือน</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="promo-box">
+                <div class="promo-img-side">
+                    <img src="images/promotion.png" alt="ชุด Healthy Set 119 บาท">
+                </div>
+                <div class="promo-content-side">
+                    <div class="promo-tag">คุ้มค่าที่สุด</div>
+                    <h3 class="promo-title">ชุด Healthy Set</h3>
+                    <p class="promo-sub">สลัด 1 + เครื่องดื่ม 1 มื้อพิเศษเพื่อความสมดุล</p>
+                    <div class="promo-price-tag">
+                        <span class="promo-price-label">ราคาพิเศษเพียง</span>
+                        <span class="promo-price-value">119 บาท</span>
+                    </div>
+                    <ul class="promo-benefits">
+                        <li><span class="check-icon">✓</span> วัตถุดิบคัดสรรอย่างดี</li>
+                        <li><span class="check-icon">✓</span> เมนูพร้อมรับประทาน สะดวก รวดเร็ว</li>
+                        <li><span class="check-icon">✓</span> ทางเลือกที่ลงตัวสำหรับวันเร่งรีบ</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-promo order-trigger" data-product="ชุด Healthy Set (119 บาท)">สั่งเลยวันนี้</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-title-box">
+                <span class="sub-title">ช่องทางการสั่งซื้อ & สอบถาม</span>
+                <h2 class="section-heading">ติดต่อสั่งซื้อ BOWL & BALANCE</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div class="contact-item">
+                        <img src="images/icon-contact.png" alt="ช่องทางการติดต่อ" class="contact-icon-img">
+                        <div>
+                            <h4>สถานที่ตั้ง & บริการ</h4>
+                            <p>สาขาใกล้สถานศึกษาและย่านสำนักงานคนทำงาน (เดลิเวอรี่ทั่วพื้นที่)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-badge-icon">📞</span>
+                        <div>
+                            <h4>เบอร์โทรศัพท์</h4>
+                            <p>02-123-4567, 089-765-4321</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-badge-icon">💬</span>
+                        <div>
+                            <h4>LINE Official / Facebook</h4>
+                            <p>@bowlandbalance (สั่งซื้อล่วงหน้าหรือเดลิเวอรี่)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-badge-icon">🕒</span>
+                        <div>
+                            <h4>เวลาเปิด-ปิด</h4>
+                            <p>เปิดให้บริการทุกวัน: 08:30 - 20:00 น.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <h3>ส่งข้อความหรือสั่งจองมื้ออาหาร</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="fullName">ชื่อ-นามสกุล</label>
+                            <input type="text" id="fullName" required placeholder="ระบุชื่อของคุณ">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">เบอร์โทรศัพท์</label>
+                            <input type="tel" id="phone" required placeholder="ระบุเบอร์โทรศัพท์ของคุณ">
+                        </div>
+                        <div class="form-group">
+                            <label for="orderSelect">เลือกเมนูที่ต้องการ</label>
+                            <select id="orderSelect">
+                                <option value="">-- เลือกเมนูหรือสอบถามทั่วไป --</option>
+                                <option value="Grilled Chicken Salad (89 บาท)">Grilled Chicken Salad - 89 บาท</option>
+                                <option value="Tuna Wholewheat Wrap (79 บาท)">Tuna Wholewheat Wrap - 79 บาท</option>
+                                <option value="ชุด Healthy Set (119 บาท)">ชุด Healthy Set - 119 บาท (โปรโมชั่นสลัด+เครื่องดื่ม)</option>
+                                <option value="สอบถามข้อมูลเพิ่มเติม">สอบถามข้อมูลเพิ่มเติม</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">รายละเอียดเพิ่มเติม / ข้อความ</label>
+                            <textarea id="message" rows="3" placeholder="ระบุรายละเอียด เช่น ความต้องการพิเศษ หรือที่อยู่จัดส่ง"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit">ส่งข้อมูลสั่งซื้อ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="BOWL & BALANCE Logo" class="footer-logo">
+                <p class="footer-about">
+                    อาหารจานเดียวและสลัดที่จัดสรรวัตถุดิบอย่างลงตัว มื้ออาหารที่ง่าย สมดุล และดีต่อสุขภาพสำหรับนักศึกษาและคนทำงานรุ่นใหม่
+                </p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>เมนูนำทาง</h4>
+                <ul>
+                    <li><a href="#hero">หน้าแรก</a></li>
+                    <li><a href="#features">จุดเด่น</a></li>
+                    <li><a href="#products">เมนูอาหาร</a></li>
+                    <li><a href="#promotion">โปรโมชั่น</a></li>
+                    <li><a href="#contact">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>ติดตามเรา</h4>
+                <p>อิ่มอร่อยสุขภาพดีได้ทุกวันกับ BOWL & BALANCE</p>
+                <div class="social-tags">
+                    <span>#BowlAndBalance</span>
+                    <span>#HealthyBalance</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 BOWL & BALANCE. สงวนลิขสิทธิ์ทั้งหมด | มื้ออาหารที่ง่ายและสมดุลเพื่อคุณ</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
